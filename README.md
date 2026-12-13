@@ -115,6 +115,13 @@ cp .env.example .env # fill in credentials, then: npm run auth
 
 Use `MCP_LINKEDIN_DRY_RUN=true` to try the tools without publishing anything.
 
+To call a tool against the real API through the MCP protocol:
+
+```bash
+node scripts/smoke.mjs get_profile
+MCP_LINKEDIN_DRY_RUN=true node scripts/smoke.mjs create_post '{"text":"Hello #mcp"}'
+```
+
 ### Layout
 
 ```
